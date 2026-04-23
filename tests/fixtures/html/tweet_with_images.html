@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Fixture Tweet</title>
+    <meta property="og:url" content="https://x.com/testuser/status/1234567890" />
+    <meta property="og:description" content="Hello from fixture&#10;Second line" />
+    <meta property="og:image" content="https://cdn.example.com/photo-1.jpg" />
+    <meta name="twitter:image" content="https://cdn.example.com/photo-2.jpg" />
+    <meta name="twitter:site" content="@testuser" />
+    <link rel="canonical" href="https://x.com/testuser/status/1234567890" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SocialMediaPosting",
+        "articleBody": "Hello from fixture\nSecond line",
+        "author": {
+          "@type": "Person",
+          "name": "Test User",
+          "sameAs": "https://x.com/testuser"
+        },
+        "image": [
+          "https://cdn.example.com/photo-1.jpg",
+          "https://cdn.example.com/photo-2.jpg"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <main>fixture</main>
+  </body>
+</html>
+
